@@ -29,6 +29,15 @@ I build business-focused software that connects modern web interfaces with backe
 | [Prizm Elite Pools](https://github.com/Talhasiddiqui2/PRIZM-ELITE-POOLS) | Service-business website front end | HTML, CSS |
 | [Food-E](https://github.com/Talhasiddiqui2/FOOD-E) | Restaurant website front-end prototype | HTML, CSS |
 
+## Public automation labs
+
+These runnable demos use fictional data and are intentionally separate from client source code.
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Lead Enrichment Lab](projects/lead-enrichment-lab) | n8n/Apify-inspired normalization, deduplication, review queues and spreadsheet-safe CSV export |
+| [Voice Event Router](projects/voice-event-router) | Signed webhooks, consent-first CRM routing and idempotency |
+
 ## Education & certifications
 
 - BSc Computer Science — National University of Modern Languages (NUML), Hyderabad

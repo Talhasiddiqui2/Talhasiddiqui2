@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Northstar Design (fictional)",
+    "website": "https://northstar.example",
+    "email": "hello@northstar.example",
+    "source": "mock-provider"
+  },
+  {
+    "name": "Cedar Workshop (fictional)",
+    "website": "https://cedar.example",
+    "email": "",
+    "source": "mock-provider"
+  },
+  {
+    "name": "Northstar duplicate",
+    "website": "https://www.northstar.example/services",
+    "email": "",
+    "source": "mock-provider"
+  },
+  {
+    "name": "Invalid record",
+    "website": "not a url"
+  }
+]
