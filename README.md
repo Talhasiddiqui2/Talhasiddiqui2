@@ -1,21 +1,51 @@
-<h1 align="center">Hi 👋, I'm Muhammad Talha Siddiqui</h1>
-<h3 align="center">A passionate Frontend Developer from Pakistan transitioning into Full-Stack development. I specialize in building custom websites from scratch as well as WordPress and Shopify e commerce stores, with expertise in integrating complex Zoho and Odoo solutions for large scale businesses</h3>
+<div align="center">
 
-- 🔭 I specialize in developing WordPress and Shopify e-commerce websites with custom code. I also provide advanced integrations with Zoho and Odoo to help scale large-scale businesses**
-- 🌱 I’m currently learning **React.js, Next.js**
+# Muhammad Talha Siddiqui
 
-- 👯 I’m looking to collaborate on **Open Source Frontend Projects**
+**Full-Stack Developer · AI Automation Specialist · CRM & E-Commerce Integrations**
 
-- 👨‍💻 All of my projects are available at [https://github.com/Talhasiddiqui2](https://github.com/Talhasiddiqui2)
+[Portfolio](https://talhasiddiqui.dev) · [LinkedIn](https://www.linkedin.com/in/muhammad-talha-siddiqui-18a36219b/) · [Email](mailto:talhasiddiqui2500@gmail.com)
 
-- 💬 Ask me about **Html , Css , Js , React**
+Hyderabad, Pakistan · Open to full-stack, AI automation and integration engineering opportunities
 
-- 📫 How to reach me **talhasiddiqui613@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## About me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+I build business-focused software that connects modern web interfaces with backend services, AI agents and automation workflows. My work spans responsive web applications, CRM integrations, voice assistants, document intelligence and e-commerce operations.
 
+- **Full-stack engineering:** React, JavaScript, Node.js, Express, REST APIs, PHP and Python.
+- **AI & automation:** n8n, Vapi.ai, Twilio, Gemini, LLM APIs and workflow orchestration.
+- **Business systems:** Zoho CRM, Projects and Books, Odoo CRM/ERP, custom dashboards and middleware.
+- **Commerce:** WordPress, WooCommerce, Shopify and eBay.
+
+## Selected projects
+
+| Project | Focus | Technology |
+| --- | --- | --- |
+| [Smart AI Voice Marketing Bot](https://github.com/Talhasiddiqui2/SMART-AI-VOICE-MARKETING-BOT) | University final-year project: conversational voice assistant | FastAPI, Gemini, Twilio, WebSockets |
+| [Takeoff Gemini AI](https://github.com/Talhasiddiqui2/takeoff-gemini-ai) | Document analysis and grounded question answering | Python, Streamlit, Gemini, PDF extraction |
+| [SignsVerse Client Portal](https://github.com/Talhasiddiqui2/signsverse-client-portal) | Closed-source project case study: unified client dashboard and CRM integrations | WordPress, PHP, Zoho APIs, OAuth 2.0 |
+| [Prizm Elite Pools](https://github.com/Talhasiddiqui2/PRIZM-ELITE-POOLS) | Service-business website front end | HTML, CSS |
+| [Food-E](https://github.com/Talhasiddiqui2/FOOD-E) | Restaurant website front-end prototype | HTML, CSS |
+
+## Education & certifications
+
+- BSc Computer Science — National University of Modern Languages (NUML), Hyderabad
+- NAVTTC Full-Stack Development — Grade A+
+- IT Specialist — JavaScript (Certiport)
+- PSEB Registered Freelancer
+
+## Technical toolkit
+
+| Frontend | Backend | AI & integrations | Commerce |
+| --- | --- | --- | --- |
+| React.js | Node.js / Express | n8n / Vapi.ai | WordPress / WooCommerce |
+| HTML / CSS / Bootstrap | Python / FastAPI | Gemini / Twilio | Shopify |
+| JavaScript / responsive UI | PHP / REST APIs | Zoho / Odoo | eBay |
+
+## Let's connect
+
+For project collaboration, full-time opportunities or technical discussions, visit **[talhasiddiqui.dev](https://talhasiddiqui.dev)** or connect on [LinkedIn](https://www.linkedin.com/in/muhammad-talha-siddiqui-18a36219b/).
+
+> Client project repositories may contain public case studies rather than proprietary source code. Demonstrations and prototypes are labeled separately from production work.
