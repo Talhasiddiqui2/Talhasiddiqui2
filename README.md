@@ -29,14 +29,19 @@ I build business-focused software that connects modern web interfaces with backe
 | [Prizm Elite Pools](https://github.com/Talhasiddiqui2/PRIZM-ELITE-POOLS) | Service-business website front end | HTML, CSS |
 | [Food-E](https://github.com/Talhasiddiqui2/FOOD-E) | Restaurant website front-end prototype | HTML, CSS |
 
-## Public automation labs
+## Public portfolio demos
 
-These runnable demos use fictional data and are intentionally separate from client source code.
+Runnable, AI-assisted portfolio demonstrations using fictional data, designed for technical review rather than claimed production deployment.
 
 | Project | What it demonstrates |
 | --- | --- |
-| [Lead Enrichment Lab](projects/lead-enrichment-lab) | n8n/Apify-inspired normalization, deduplication, review queues and spreadsheet-safe CSV export |
-| [Voice Event Router](projects/voice-event-router) | Signed webhooks, consent-first CRM routing and idempotency |
+| [n8n Lead Generation Automation](https://github.com/Talhasiddiqui2/lead-enrichment-automation) | Workflow template, normalization, deduplication, review queues and safe CSV export |
+| [AI Voice Event Router](https://github.com/Talhasiddiqui2/ai-voice-event-router) | Signed webhooks, consent-first CRM routing and idempotency |
+| [React CRM Dashboard](https://github.com/Talhasiddiqui2/react-crm-dashboard) | Responsive lead pipeline, search, filters, KPI summaries and stage updates |
+| [Zoho & Odoo Integration](https://github.com/Talhasiddiqui2/zoho-odoo-integration) | Contact field mapping, validation, dry-run synchronization and mock adapters |
+| [Node.js E-Commerce API](https://github.com/Talhasiddiqui2/node-ecommerce-api) | REST catalog, carts, order validation, inventory and retry-safe checkout |
+
+The demos include source, setup documentation and automated tests.
 
 ## Education & certifications
 
