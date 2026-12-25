@@ -41,7 +41,7 @@ Runnable, AI-assisted portfolio demonstrations using fictional data, designed fo
 | [AI Support Ticket Triage](https://github.com/Talhasiddiqui2/ai-support-ticket-triage) | Local NLP classifier, confidence-based human review, Python REST API and evaluation |
 | [n8n Lead Generation Automation](https://github.com/Talhasiddiqui2/lead-enrichment-automation) | Workflow template, normalization, deduplication, review queues and safe CSV export |
 | [AI Voice Event Router](https://github.com/Talhasiddiqui2/ai-voice-event-router) | Signed webhooks, consent-first CRM routing and idempotency |
-| [React CRM Dashboard](https://github.com/Talhasiddiqui2/react-crm-dashboard) | Responsive lead pipeline, search, filters, KPI summaries and stage updates |
+| [React CRM Dashboard](https://github.com/Talhasiddiqui2/react-crm-dashboard) | Responsive lead pipeline, search, filters, KPI summaries and stage updates · [Live demo](https://talhasiddiqui2.github.io/react-crm-dashboard/) |
 | [Zoho & Odoo Integration](https://github.com/Talhasiddiqui2/zoho-odoo-integration) | Contact field mapping, validation, dry-run synchronization and mock adapters |
 | [Node.js E-Commerce API](https://github.com/Talhasiddiqui2/node-ecommerce-api) | REST catalog, carts, order validation, inventory and retry-safe checkout |
 
