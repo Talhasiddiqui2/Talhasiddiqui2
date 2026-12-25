@@ -35,6 +35,9 @@ Runnable, AI-assisted portfolio demonstrations using fictional data, designed fo
 
 | Project | What it demonstrates |
 | --- | --- |
+| [RAG Knowledge Base API](https://github.com/Talhasiddiqui2/rag-knowledge-base-api) | Grounded lexical retrieval, source citations, abstention, Node.js API and Docker CI |
+| [Webhook Retry Queue](https://github.com/Talhasiddiqui2/webhook-retry-queue) | Durable SQLite queue, idempotent delivery, exponential backoff and dead-letter handling |
+| [Smart API Retry](https://github.com/Talhasiddiqui2/activepieces-smart-api-retry) | Independent TypeScript retry prototype inspired by an Activepieces issue; not an upstream fix |
 | [AI Support Ticket Triage](https://github.com/Talhasiddiqui2/ai-support-ticket-triage) | Local NLP classifier, confidence-based human review, Python REST API and evaluation |
 | [n8n Lead Generation Automation](https://github.com/Talhasiddiqui2/lead-enrichment-automation) | Workflow template, normalization, deduplication, review queues and safe CSV export |
 | [AI Voice Event Router](https://github.com/Talhasiddiqui2/ai-voice-event-router) | Signed webhooks, consent-first CRM routing and idempotency |
